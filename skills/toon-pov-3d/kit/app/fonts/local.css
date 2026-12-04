@@ -1,0 +1,5 @@
+/* All variable fonts: declare the full weight range so the browser drives the wght axis. */
+@font-face{font-family:'Nunito';font-weight:200 1000;font-style:normal;src:url(Nunito-900.woff2) format('woff2');}
+@font-face{font-family:'Nunito Sans';font-weight:200 1000;font-style:normal;src:url(NunitoSans-800.woff2) format('woff2');}
+@font-face{font-family:'Big Shoulders Display';font-weight:100 900;font-style:normal;src:url(BigShouldersDisplay-var.woff2) format('woff2');}
+@font-face{font-family:'Courier Prime';font-weight:700;font-style:normal;src:url(CourierPrime-700.woff2) format('woff2');}

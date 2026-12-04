@@ -1,0 +1,13 @@
+{
+  "title": "Starter Scene",
+  "mood": "golden-hour",
+  "fps": 30,
+  "duration": 6.0,
+  "beats": {
+    "intro": 0.0,
+    "turn": 1.6,
+    "react": 3.4,
+    "end": 6.0
+  },
+  "textWindows": []
+}

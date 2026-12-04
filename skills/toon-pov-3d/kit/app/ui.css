@@ -1,0 +1,28 @@
+html,body{margin:0;padding:0;background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;transform-origin:0 0}
+#c{position:absolute;inset:0;width:1080px;height:1920px;display:block}
+#ui{position:absolute;inset:0;pointer-events:none;font-synthesis:none;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+#ui *{box-sizing:border-box}
+
+/* Safe zone (1080x1920): top >= 136px, bottom <= 1575px (bottom 18% clear), right rail x <= 930px.
+   IMPORTANT: Never animate opacity on an ancestor of backdrop-filter — animate transform only. */
+
+/* Word-timed speaker-colored subtitles */
+.sb{position:absolute;left:70px;width:850px;top:1340px;transform:translateY(-50%);display:none;text-wrap:balance;
+  text-align:center;font:900 62px/1.14 'Nunito';letter-spacing:.004em}
+.sb .w{display:inline-block;margin:0 .125em;paint-order:stroke fill;-webkit-text-stroke:13px #140f0d;transform-origin:50% 85%;
+  text-shadow:0 6px 0 rgba(14,9,7,.5),0 14px 28px rgba(0,0,0,.32);will-change:transform,opacity}
+.sb .em{font-size:1.32em;line-height:.95;letter-spacing:.01em}
+.sb .huge{font-size:1.85em;line-height:.9}
+
+/* Optional frosted-glass card (drop-in with transform, never opacity on wrapper) */
+.card-wrap{position:absolute;left:34px;right:34px;top:136px;display:none;transform-origin:50% 0}
+.card{position:relative;border-radius:42px;overflow:hidden;
+  box-shadow:0 42px 84px -28px rgba(24,10,2,.6),0 14px 28px -12px rgba(24,10,2,.4),0 0 0 1.5px rgba(255,255,255,.28) inset}
+.card-hd{height:78px;display:flex;align-items:center;gap:14px;padding:0 32px;color:#fff;
+  background:linear-gradient(180deg,#ffa63f 0%,#fa8a1c 52%,#f1760e 100%);
+  font:900 28px/1 'Nunito Sans';letter-spacing:.075em}
+.card-bd{padding:26px 40px 34px;
+  background:linear-gradient(180deg,rgba(255,252,248,.88),rgba(247,242,235,.82));
+  -webkit-backdrop-filter:blur(32px) saturate(1.8);backdrop-filter:blur(32px) saturate(1.8);
+  font:760 46px/1.2 'Nunito Sans';color:#241e1a}

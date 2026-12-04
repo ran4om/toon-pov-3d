@@ -1,0 +1,7 @@
+{
+  "duration": 6.0,
+  "lines": [
+    { "id": "l01", "who": "FRIEND", "start": 0.6, "end": 2.4, "text": "Hey — did you hear that?" },
+    { "id": "l02", "who": "POV", "start": 2.7, "end": 4.2, "text": "Wait, don't move." }
+  ]
+}
